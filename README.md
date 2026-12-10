@@ -1,4 +1,4 @@
-### Hi, I'm Aarav 👋
+### Hi, I'm Aarav
 
 MComp Computer Science & AI at the **University of Bath** · incoming **AI Engineer placement at Alpine F1** (2027) · data architecture consultant on UK public-sector projects.
 
