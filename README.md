@@ -15,4 +15,4 @@ I'm interested in **reliable machine learning under uncertainty**: knowing when 
 #### Tools
 Python · PyTorch · NumPy/pandas · SQL · Java · C++ · Databricks (Certified Data Engineer Associate) · FastAPI · Docker · Kubernetes
 
-📫 aaravraheja99@gmail.com
+aaravraheja99@gmail.com
