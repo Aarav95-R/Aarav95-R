@@ -13,6 +13,8 @@ I'm interested in reliable machine learning under uncertainty: knowing when a mo
 
 **[safe-grounding-proposal](https://github.com/Aarav95-R/safe-grounding-proposal)**: research proposal for checking a whole LLM-generated robot plan in simulation before it runs. Implementation in progress.
 
+**[llm-calibration](https://github.com/Aarav95-R/llm-calibration)**: does the LLM know when it's wrong? Measures how well small open LLMs' confidence matches their accuracy on MMLU, fixes it with temperature scaling, and uses conformal prediction so the model can abstain with a 90% coverage guarantee. In progress.
+
 ### Quant
 
 **[REDSHIFT](https://github.com/Aarav95-R/Red-Shift-multi-asset-forward-tracker)**: live forward tracker for a 55/25/20 equity–bond–gold allocation with a 200-day trend filter. [Live dashboard](https://aarav95-r.github.io/Red-Shift-multi-asset-forward-tracker/).
